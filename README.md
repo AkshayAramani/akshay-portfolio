@@ -1,18 +1,39 @@
+
 # Akshay Aramani – Portfolio
 
-React + Vite. Dark theme, responsive.
+My personal Business Analytics portfolio built using React and Vite.
 
-## Run
-```
+## Tech Stack
+- React
+- JavaScript
+- CSS
+- Vite
+
+## Run Locally
+
+```bash
 npm install
-npm run dev      # local preview
-npm run build    # production build in /dist
+npm run dev
 ```
 
-## Update your content
-- Edit `src/data.js` (text, links, projects). Lines marked PLACEHOLDER need your real links.
-- Put your photo at `public/profile.jpg` (square, 600×600+). Until then initials show.
-- Put your resume at `public/Akshay_Aramani_Resume.pdf` for the download button.
+## Production Build
 
-## Deploy
-Push to GitHub and import the repo on Vercel or Netlify (build: `npm run build`, output: `dist`).
+```bash
+npm run build
+```
+
+## Portfolio Features
+- Responsive dark-themed design
+- Professional introduction
+- Skills and experience
+- Projects and certifications
+- Resume download
+- Contact and social links
+
+## Deployment
+Hosted using GitHub Pages.
+
+## Author
+Akshay Aramani
+
+[LinkedIn](https://www.linkedin.com/in/akshay-aramani/) | [GitHub](https://github.com/AkshayAramani)
